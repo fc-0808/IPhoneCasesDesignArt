@@ -1,0 +1,6 @@
+node_modules/
+.env
+tokens.json
+pending-oauth.json
+*.log
+.DS_Store

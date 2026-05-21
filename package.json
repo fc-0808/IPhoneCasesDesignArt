@@ -1,0 +1,22 @@
+{
+  "name": "iphonecasesdesignart-etsy-tool",
+  "version": "0.1.0",
+  "description": "Internal Etsy Open API v3 tool for IPhoneCasesDesignArt — inventory and order fulfillment.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "auth": "node src/auth/startOAuthFlow.js",
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["etsy", "oauth2", "pkce", "inventory"],
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
